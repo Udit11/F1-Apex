@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+  --bg-0: #090b0e;
+  --surface-1: #101318;
+  --surface-2: #15191f;
+  --surface-3: #1b2028;
+  --line: #2a3039;
+  --line-strong: #3a424e;
+  --text-1: #f0f3f6;
+  --text-2: #b2bbc6;
+  --text-3: #77818e;
+  --signal: #ef343a;
+  --signal-dim: #401b20;
+  --weak: #f05a62;
+  --strength: #38c78a;
+  --warning: #e6b450;
+  --reference: #55a9e8;
+  --selected: #55a9e8;
+  --plot-grid: #292f37;
+  --focus: #8bc7ff;
+  --font-ui: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --type-11: 0.6875rem;
+  --type-12: 0.75rem;
+  --type-13: 0.8125rem;
+  --type-15: 0.9375rem;
+  --type-20: 1.25rem;
+  --type-28: 1.75rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --radius-1: 2px;
+  --radius-2: 3px;
+  --radius-3: 4px;
+  --elevation-1: 0 1px 0 rgb(255 255 255 / 2%);
+  --elevation-2: 0 8px 24px rgb(0 0 0 / 22%);
+  --z-rail: 10;
+  --z-header: 20;
+  --z-popover: 30;
+  --z-dialog: 40;
+  --motion-fast: 120ms;
+  --motion-standard: 160ms;
+}
+
+[data-palette="colorblind"] {
+  --weak: #f0a35e;
+  --strength: #56b4e9;
+  --warning: #f0d264;
+  --reference: #cc79a7;
+  --selected: #56b4e9;
+}

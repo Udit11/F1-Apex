@@ -1,0 +1,24 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    env_file:
+      - ./backend/.env
+    environment:
+      APEX_DATA_DIR: /data
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      GEMINI_TEMPERATURE: ${GEMINI_TEMPERATURE:-0.2}
+      GEMINI_MAX_OUTPUT_TOKENS: ${GEMINI_MAX_OUTPUT_TOKENS:-2048}
+      GEMINI_TIMEOUT_S: ${GEMINI_TIMEOUT_S:-60}
+      GEMINI_FALLBACK_MODEL: ${GEMINI_FALLBACK_MODEL:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+      GEMINI_MAX_EVIDENCE_CHARS: ${GEMINI_MAX_EVIDENCE_CHARS:-60000}
+      SOURCE_ORDER: ${SOURCE_ORDER:-openf1,fastf1}
+      APEX_INGEST_SESSION_TIMEOUT_SECONDS: ${APEX_INGEST_SESSION_TIMEOUT_SECONDS:-900}
+      APEX_FASTF1_AUTH_TIMEOUT_SECONDS: ${APEX_FASTF1_AUTH_TIMEOUT_SECONDS:-60}
+    volumes: ["./backend/data:/data"]
+  frontend:
+    build: ./frontend
+    ports: ["5173:5173"]
+    environment: ["VITE_PROXY=http://backend:8000"]

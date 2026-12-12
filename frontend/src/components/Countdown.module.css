@@ -1,0 +1,28 @@
+.countdown {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2);
+  padding: 3px 8px;
+  color: var(--text-2);
+  font-size: var(--type-11);
+  white-space: nowrap;
+}
+
+.countdown b {
+  color: var(--warning);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.countdownAt {
+  color: var(--text-3);
+}
+
+.warning {
+  border-color: #574825;
+  color: var(--warning);
+}

@@ -1,0 +1,321 @@
+{
+  "label": "SYNTHETIC — test-only APEX API responses; never import into application code",
+  "context": {
+    "year": 2025,
+    "event": {
+      "name": "SYNTHETIC Grand Prix",
+      "country": "SYNTHETIC",
+      "location": "SYNTHETIC Circuit",
+      "date_utc": "2025-11-22T14:00:00+00:00",
+      "sessions": ["Practice 1", "Practice 2", "Practice 3", "Qualifying", "Race"],
+      "session_schedule": [
+        { "name": "Practice 1", "date_utc": "2025-11-21T10:00:00+00:00" },
+        { "name": "Practice 2", "date_utc": "2025-11-21T14:00:00+00:00" },
+        { "name": "Practice 3", "date_utc": "2025-11-22T10:00:00+00:00" },
+        { "name": "Qualifying", "date_utc": "2025-11-22T14:00:00+00:00" },
+        { "name": "Race", "date_utc": "2025-11-23T14:00:00+00:00" }
+      ]
+    },
+    "session": { "name": "Qualifying", "date_utc": "2025-11-22T14:00:00+00:00" },
+    "completed_sessions": [
+      { "name": "Practice 1", "date_utc": "2025-11-21T10:00:00+00:00" },
+      { "name": "Practice 2", "date_utc": "2025-11-21T14:00:00+00:00" },
+      { "name": "Practice 3", "date_utc": "2025-11-22T10:00:00+00:00" },
+      { "name": "Qualifying", "date_utc": "2025-11-22T14:00:00+00:00" }
+    ],
+    "upcoming_sessions": [{ "name": "Race", "date_utc": "2025-11-23T14:00:00+00:00", "state": "upcoming" }],
+    "weekend_state": "in_progress",
+    "fallback_reason": null,
+    "config": { "team": "SYNTHETIC Team", "prospects": ["C03", "D04", "E05"] }
+  },
+  "seasons": [2025],
+  "events": [{
+    "round": 1,
+    "name": "SYNTHETIC Grand Prix",
+    "country": "SYNTHETIC",
+    "location": "SYNTHETIC Circuit",
+    "date_utc": "2025-11-22T14:00:00+00:00",
+    "sessions": ["Practice 1", "Practice 2", "Practice 3", "Qualifying", "Race"],
+    "session_schedule": [
+      { "name": "Practice 1", "date_utc": "2025-11-21T10:00:00+00:00" },
+      { "name": "Practice 2", "date_utc": "2025-11-21T14:00:00+00:00" },
+      { "name": "Practice 3", "date_utc": "2025-11-22T10:00:00+00:00" },
+      { "name": "Qualifying", "date_utc": "2025-11-22T14:00:00+00:00" },
+      { "name": "Race", "date_utc": "2025-11-23T14:00:00+00:00" }
+    ]
+  }],
+  "weekendStatus": {
+    "weekend_state": "in_progress",
+    "sessions": [
+      { "name": "Practice 1", "date_utc": "2025-11-21T10:00:00+00:00", "estimated_end_utc": "2025-11-21T11:10:00+00:00", "state": "ingested", "last_error": null, "attempt": 1, "next_retry_at": null, "duration_s": 12.1 },
+      { "name": "Practice 2", "date_utc": "2025-11-21T14:00:00+00:00", "estimated_end_utc": "2025-11-21T15:10:00+00:00", "state": "ingested", "last_error": null, "attempt": 1, "next_retry_at": null, "duration_s": 11.2 },
+      { "name": "Practice 3", "date_utc": "2025-11-22T10:00:00+00:00", "estimated_end_utc": "2025-11-22T11:10:00+00:00", "state": "ingested", "last_error": null, "attempt": 1, "next_retry_at": null, "duration_s": 10.4 },
+      { "name": "Qualifying", "date_utc": "2025-11-22T14:00:00+00:00", "estimated_end_utc": "2025-11-22T15:10:00+00:00", "state": "ingested", "last_error": null, "attempt": 1, "next_retry_at": null, "duration_s": 14.8 },
+      { "name": "Race", "date_utc": "2025-11-23T14:00:00+00:00", "estimated_end_utc": "2025-11-23T16:10:00+00:00", "state": "upcoming", "last_error": null, "attempt": 0, "next_retry_at": null, "duration_s": null }
+    ]
+  },
+  "weekend": {
+    "sessions": ["Practice 1", "Practice 2", "Practice 3", "Qualifying", "Race"],
+    "session": "Race",
+    "drivers": [
+      { "driver": "A01", "team": "SYNTHETIC Team" },
+      { "driver": "B02", "team": "SYNTHETIC Team" },
+      { "driver": "C03", "team": "SYNTHETIC Competitor" },
+      { "driver": "D04", "team": "SYNTHETIC Competitor" },
+      { "driver": "E05", "team": "SYNTHETIC Competitor" }
+    ]
+  },
+  "circuit": {
+    "reference_driver": "C03",
+    "sections": [
+      { "id": "T1", "name": "Turn 1", "kind": "corner", "start": 0, "end": 500, "apex": 250 },
+      { "id": "S1", "name": "Straight 1", "kind": "straight", "start": 500, "end": 1000 }
+    ],
+    "drivers": {
+      "A01": { "team": "SYNTHETIC Team", "lap_time_s": 90.12, "compound": "SYNTHETIC SOFT" },
+      "B02": { "team": "SYNTHETIC Team", "lap_time_s": 90.22, "compound": "SYNTHETIC SOFT" },
+      "C03": { "team": "SYNTHETIC Competitor", "lap_time_s": 90.00, "compound": "SYNTHETIC SOFT" },
+      "D04": { "team": "SYNTHETIC Competitor", "lap_time_s": 90.35, "compound": "SYNTHETIC MEDIUM" },
+      "E05": { "team": "SYNTHETIC Competitor", "lap_time_s": 90.45, "compound": "SYNTHETIC HARD" }
+    },
+    "path": {
+      "X": [0, 60, 120, 180, 240, 300, 360, 420, 480, 540, 600, 660, 720, 780, 840, 900, 960, 1000],
+      "Y": [0, 30, 65, 100, 120, 110, 75, 35, 0, -30, -65, -100, -120, -110, -75, -35, 0, 18],
+      "Distance": [0, 60, 120, 180, 240, 300, 360, 420, 480, 540, 600, 660, 720, 780, 840, 900, 960, 1000]
+    }
+  },
+  "analysis": {
+    "analysis": [
+      {
+        "section": { "id": "T1", "name": "Turn 1", "kind": "corner", "start": 0, "end": 500, "apex": 250 },
+        "best_driver": "C03",
+        "metrics": {
+          "A01": { "time_s": 10.12, "entry_kph": 210, "min_kph": 105, "exit_kph": 180, "brake_point_m_before_entry": 72, "throttle_pickup_m_after_apex": 18, "apex_gear": 3 },
+          "B02": { "time_s": 10.18, "entry_kph": 208, "min_kph": 103, "exit_kph": 178, "brake_point_m_before_entry": 75, "throttle_pickup_m_after_apex": 20, "apex_gear": 3 },
+          "C03": { "time_s": 10.00, "entry_kph": 212, "min_kph": 110, "exit_kph": 185, "brake_point_m_before_entry": 70, "throttle_pickup_m_after_apex": 13, "apex_gear": 4 },
+          "D04": { "time_s": 10.30, "entry_kph": 205, "min_kph": 100, "exit_kph": 174, "brake_point_m_before_entry": 80, "throttle_pickup_m_after_apex": 24, "apex_gear": 3 },
+          "E05": { "time_s": 10.40, "entry_kph": 202, "min_kph": 98, "exit_kph": 171, "brake_point_m_before_entry": 82, "throttle_pickup_m_after_apex": 27, "apex_gear": 3 }
+        },
+        "team": {
+          "A01": { "loss_to_best_s": 0.12, "field_position": 2, "status": "weakness", "cause_hint": "lower exit speed: inferred traction / throttle-pickup difference", "hint_note": "SYNTHETIC inference only" },
+          "B02": { "loss_to_best_s": 0.18, "field_position": 3, "status": "weakness", "cause_hint": null, "hint_note": null }
+        },
+        "ranking": [
+          { "driver": "C03", "time_s": 10.00, "delta_to_best_s": 0 },
+          { "driver": "A01", "time_s": 10.12, "delta_to_best_s": 0.12 },
+          { "driver": "B02", "time_s": 10.18, "delta_to_best_s": 0.18 }
+        ]
+      },
+      {
+        "section": { "id": "S1", "name": "Straight 1", "kind": "straight", "start": 500, "end": 1000 },
+        "best_driver": "A01",
+        "metrics": {
+          "A01": { "time_s": 8.00, "entry_kph": 180, "min_kph": 180, "exit_kph": 250 },
+          "B02": { "time_s": 8.02, "entry_kph": 178, "min_kph": 178, "exit_kph": 248 },
+          "C03": { "time_s": 8.05, "entry_kph": 185, "min_kph": 185, "exit_kph": 252 },
+          "D04": { "time_s": 8.10, "entry_kph": 174, "min_kph": 174, "exit_kph": 245 },
+          "E05": { "time_s": 8.20, "entry_kph": 171, "min_kph": 171, "exit_kph": 242 }
+        },
+        "team": {
+          "A01": { "loss_to_best_s": 0, "field_position": 1, "status": "strength", "cause_hint": null, "hint_note": null },
+          "B02": { "loss_to_best_s": 0.02, "field_position": 2, "status": "strength", "cause_hint": null, "hint_note": null }
+        },
+        "ranking": [
+          { "driver": "A01", "time_s": 8.00, "delta_to_best_s": 0 },
+          { "driver": "B02", "time_s": 8.02, "delta_to_best_s": 0.02 },
+          { "driver": "C03", "time_s": 8.05, "delta_to_best_s": 0.05 }
+        ]
+      }
+    ],
+    "opportunities": {},
+    "limitations": ["SYNTHETIC telemetry is for automated UI testing only."]
+  },
+  "trace": {
+    "section": { "id": "T1", "name": "Turn 1", "kind": "corner", "start": 0, "end": 500, "apex": 250 },
+    "traces": {
+      "A01": {
+      "Distance": [0, 100, 200, 300, 400, 500],
+      "Speed": [210, 170, 120, 105, 150, 180],
+      "Throttle": [10, 5, 15, 55, 90, 100],
+      "Brake": [0.8, 0.5, 0.1, 0, 0, 0],
+      "nGear": [5, 4, 3, 3, 4, 5],
+      "X": [0, 60, 120, 180, 240, 300],
+      "Y": [0, 30, 65, 100, 120, 110]
+      },
+      "C03": {
+      "Distance": [0, 100, 200, 300, 400, 500],
+      "Speed": [212, 180, 130, 110, 160, 185],
+      "Throttle": [15, 8, 20, 62, 94, 100],
+      "Brake": [0.7, 0.4, 0.05, 0, 0, 0],
+      "nGear": [5, 4, 4, 4, 5, 6],
+      "X": [0, 60, 120, 180, 240, 300],
+      "Y": [0, 32, 67, 102, 122, 112]
+      }
+    },
+    "scope_traces": [
+      {
+        "driver": "A01", "session": "Qualifying", "lap": 8, "compound": "SYNTHETIC SOFT", "tyre_age": 2,
+        "trace": {
+          "Distance": [0, 100, 200, 300, 400, 500],
+          "Speed": [210, 170, 120, 105, 150, 180],
+          "Throttle": [10, 5, 15, 55, 90, 100],
+          "Brake": [0.8, 0.5, 0.1, 0, 0, 0],
+          "nGear": [5, 4, 3, 3, 4, 5],
+          "X": [0, 60, 120, 180, 240, 300],
+          "Y": [0, 30, 65, 100, 120, 110]
+        }
+      },
+      {
+        "driver": "C03", "session": "Qualifying", "lap": 6, "compound": "SYNTHETIC SOFT", "tyre_age": 1,
+        "trace": {
+          "Distance": [0, 100, 200, 300, 400, 500],
+          "Speed": [212, 180, 130, 110, 160, 185],
+          "Throttle": [15, 8, 20, 62, 94, 100],
+          "Brake": [0.7, 0.4, 0.05, 0, 0, 0],
+          "nGear": [5, 4, 4, 4, 5, 6],
+          "X": [0, 60, 120, 180, 240, 300],
+          "Y": [0, 32, 67, 102, 122, 112]
+        }
+      }
+    ]
+  },
+  "carryForward": {
+    "status": "ready",
+    "team": "SYNTHETIC Team",
+    "team_drivers": ["A01", "B02"],
+    "sessions_used": ["Practice 2", "Qualifying"],
+    "findings": [{
+      "finding": "A01 lost 0.120s in Turn 1 during Qualifying; weakness also appeared in practice.",
+      "section": { "id": "T1", "name": "Turn 1", "kind": "corner", "start": 0, "end": 500, "apex": 250 },
+      "evidence": [
+        { "session": "Qualifying", "lap": 8, "driver": "A01", "section_loss_s": 0.12 },
+        { "session": "Practice 2", "lap": 12, "driver": "A01", "section_loss_s": 0.08 }
+      ],
+      "support": { "sessions": 2, "laps": 2 },
+      "reference_driver": "C03",
+      "potential_impact": { "section_loss_s": 0.12, "note": "Measured section gap; not a predicted gain." },
+      "confidence": "high",
+      "cause_hint": "Inferred: possible traction / throttle-pickup difference",
+      "weakness_also_present_in_fp": true,
+      "race_relevance": { "matters": true, "area_type": "traction-sensitive corner", "reason": "SYNTHETIC evidence" },
+      "over_stint_assessment": {
+        "qualifying_compound": "SYNTHETIC SOFT",
+        "practice_degradation": [{ "session": "Practice 2", "compound": "SYNTHETIC SOFT", "laps": 8, "deg_s_per_lap": 0.11 }],
+        "interpretation": "Practice whole-lap degradation is context only.",
+        "fuel_corrected": false
+      },
+      "limitations": ["SYNTHETIC test data only."]
+    }],
+    "practice_degradation": {
+      "stints": [{ "session": "Practice 2", "driver": "A01", "compound": "SYNTHETIC SOFT", "laps": 8, "deg_s_per_lap": 0.11 }],
+      "compounds": { "SYNTHETIC SOFT": { "median_s_per_lap": 0.11, "stints": 1 } },
+      "fuel_corrected": false,
+      "limitations": ["SYNTHETIC test data only."]
+    },
+    "qualifying_grid_comparisons": [],
+    "predicted_vs_actual": null,
+    "limitations": ["SYNTHETIC fixture."]
+  },
+  "evaluation": {
+    "A01": {
+      "qualifying_pace": { "score": 0.8, "best_lap_s": 90.12, "gap_to_teammate_s": -0.1 },
+      "low_speed_corners": { "score": 0.65, "mean_loss_s": 0.08 },
+      "high_speed_corners": { "score": 0.7, "mean_loss_s": 0.02 },
+      "consistency": { "score": 0.6 },
+      "tyre_management": { "score": 0.55 },
+      "caveats": ["SYNTHETIC test data only."]
+    },
+    "B02": {
+      "qualifying_pace": { "score": 0.7, "best_lap_s": 90.22, "gap_to_teammate_s": 0.1 },
+      "low_speed_corners": { "score": 0.58, "mean_loss_s": 0.1 },
+      "high_speed_corners": { "score": 0.75, "mean_loss_s": 0.01 },
+      "consistency": { "score": 0.62 },
+      "tyre_management": { "score": 0.5 },
+      "caveats": ["SYNTHETIC test data only."]
+    },
+    "C03": {
+      "qualifying_pace": { "score": 0.9, "best_lap_s": 90, "gap_to_teammate_s": null },
+      "low_speed_corners": { "score": 0.9, "mean_loss_s": 0.01 },
+      "high_speed_corners": { "score": 0.8, "mean_loss_s": 0.02 },
+      "consistency": { "score": 0.8 },
+      "tyre_management": { "score": 0.7 },
+      "caveats": ["SYNTHETIC test data only."]
+    },
+    "D04": {
+      "qualifying_pace": { "score": 0.5, "best_lap_s": 90.35, "gap_to_teammate_s": null },
+      "low_speed_corners": { "score": 0.4, "mean_loss_s": 0.2 },
+      "high_speed_corners": { "score": 0.6, "mean_loss_s": 0.04 },
+      "consistency": { "score": 0.55 },
+      "tyre_management": { "score": 0.4 },
+      "caveats": ["SYNTHETIC test data only."]
+    },
+    "E05": {
+      "qualifying_pace": { "score": 0.4, "best_lap_s": 90.45, "gap_to_teammate_s": null },
+      "low_speed_corners": { "score": 0.35, "mean_loss_s": 0.3 },
+      "high_speed_corners": { "score": 0.45, "mean_loss_s": 0.08 },
+      "consistency": { "score": 0.5 },
+      "tyre_management": { "score": 0.45 },
+      "caveats": ["SYNTHETIC test data only."]
+    }
+  },
+  "tyres": {
+    "stints": [
+      { "driver": "A01", "session": "Practice 1", "source": "SYNTHETIC", "stint": 1, "compound": "SYNTHETIC SOFT", "laps": 10, "deg_s_per_lap": 0.12, "base_s": 91, "consistency_std_s": 0.2 },
+      { "driver": "B02", "session": "Practice 2", "source": "SYNTHETIC", "stint": 2, "compound": "SYNTHETIC HARD", "laps": 15, "deg_s_per_lap": 0.06, "base_s": 92, "consistency_std_s": 0.15 }
+    ],
+    "compound_models": {
+      "SYNTHETIC SOFT": { "base_s": 91, "deg_s_per_lap": 0.12, "n_stints": 1 },
+      "SYNTHETIC HARD": { "base_s": 92, "deg_s_per_lap": 0.06, "n_stints": 1 }
+    },
+    "sessions_used": ["Practice 1", "Practice 2", "Practice 3", "Qualifying"],
+    "sources_by_session": { "Practice 1": "SYNTHETIC", "Practice 2": "SYNTHETIC", "Practice 3": "SYNTHETIC", "Qualifying": "SYNTHETIC" },
+    "limitations": ["SYNTHETIC test data only."]
+  },
+  "strategy": {
+    "compound_models": {
+      "SYNTHETIC SOFT": { "base_s": 91, "deg_s_per_lap": 0.12, "n_stints": 1 },
+      "SYNTHETIC HARD": { "base_s": 92, "deg_s_per_lap": 0.06, "n_stints": 1 }
+    },
+    "strategies": [
+      { "stops": 1, "compounds": ["SYNTHETIC SOFT", "SYNTHETIC HARD"], "stint_laps": [29, 29], "race_time_s": 5350, "delta_to_best_s": 0 },
+      { "stops": 1, "compounds": ["SYNTHETIC HARD", "SYNTHETIC SOFT"], "stint_laps": [29, 29], "race_time_s": 5355, "delta_to_best_s": 5 },
+      { "stops": 2, "compounds": ["SYNTHETIC SOFT", "SYNTHETIC HARD", "SYNTHETIC SOFT"], "stint_laps": [19, 19, 20], "race_time_s": 5360, "delta_to_best_s": 10 }
+    ],
+    "assumptions": { "pit_loss_s": 22, "sc_factor": 1, "fuel_correction": false, "traffic_modelled": false },
+    "sessions_used": ["Practice 1", "Practice 2", "Practice 3", "Qualifying"],
+    "sources_by_session": { "Practice 1": "SYNTHETIC", "Practice 2": "SYNTHETIC", "Practice 3": "SYNTHETIC", "Qualifying": "SYNTHETIC" },
+    "limitations": ["SYNTHETIC test data only."]
+  },
+  "aiModels": {
+    "active_model": "gemini-synthetic-flash",
+    "fallback_model": null,
+    "models": [
+      { "id": "gemini-synthetic-flash", "display_name": "SYNTHETIC Flash", "active": true },
+      { "id": "gemini-synthetic-pro", "display_name": "SYNTHETIC Pro", "active": false }
+    ]
+  },
+  "ai": {
+    "llm": false,
+    "answer": "SYNTHETIC fixture answer. The current backend provides no LLM explanation.",
+    "model": "gemini-synthetic-flash",
+    "ungrounded_numbers": ["9.0"],
+    "evidence_trimming": {
+      "trimmed": false,
+      "original_chars": 0,
+      "sent_chars": 0,
+      "removed_lap_meta": 0,
+      "removed_opportunities": 0,
+      "removed_limitations": 0
+    },
+    "evidence": {
+      "session": "Qualifying",
+      "team_drivers": ["A01", "B02"],
+      "opportunities": {
+        "A01": [{ "section": "Turn 1", "id": "T1", "loss_to_best_s": 0.12, "field_position": 2, "status": "weakness", "cause_hint": "possible traction difference", "hint_note": "SYNTHETIC", "reference": "C03" }]
+      },
+      "limitations": ["SYNTHETIC fixture limitation."],
+      "lap_meta": {}
+    }
+  },
+  "config": { "team": "SYNTHETIC Team", "prospects": ["C03", "D04", "E05"] }
+}

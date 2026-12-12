@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]
+pandas
+numpy
+scipy
+pyarrow
+fastf1>=3.4
+google-genai
+python-dotenv
+pytest
+httpx

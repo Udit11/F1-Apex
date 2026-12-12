@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 360px;
+  min-height: 100%;
+  background: var(--bg-0);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg-0);
+  color: var(--text-1);
+  font-family: var(--font-ui);
+  font-size: var(--type-13);
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+figure {
+  margin: 0;
+}
+
+.plotlyCanvas,
+.plotlyCanvas .js-plotly-plot,
+.plotlyCanvas .plot-container,
+.plotlyCanvas .svg-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.plotlyCanvas .modebar {
+  display: none !important;
+}
+
+button,
+input,
+textarea {
+  color: inherit;
+  font: inherit;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--signal);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+input::placeholder {
+  color: var(--text-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
